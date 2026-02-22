@@ -1,0 +1,122 @@
+{
+  "kind": "build_request",
+  "title": "Create student productivity app with timetable, homework tracker, and daily log",
+  "projectName": "Study Planner",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a timetable feature that allows users to add, edit, and delete time slots with subject/activity name, day of the week, and time period",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "create a app in which i can make timetable"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can create new timetable entries with subject name, day, start time, and end time",
+        "Users can edit existing timetable entries",
+        "Users can delete timetable entries",
+        "Timetable displays entries organized by day of the week",
+        "All timetable data persists across sessions"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a homework tracker that allows users to add school homework tasks and mark them as done or pending",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "note that school and tution homework done"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can add new school homework with title and optional description",
+        "Users can mark school homework as done or pending",
+        "Users can view a list of all school homework with completion status",
+        "Users can delete school homework entries",
+        "School homework data persists across sessions"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a homework tracker that allows users to add tuition homework tasks and mark them as done or pending",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "note that school and tution homework done"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can add new tuition homework with title and optional description",
+        "Users can mark tuition homework as done or pending",
+        "Users can view a list of all tuition homework with completion status",
+        "Users can delete tuition homework entries",
+        "Tuition homework data persists across sessions"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a daily activity log that allows users to record things they did today with timestamps",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "note things i did today"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can add new daily activity entries with description and timestamp",
+        "Users can view all activities logged for today",
+        "Users can view activities from previous days organized by date",
+        "Users can edit or delete activity entries",
+        "Activity log data persists across sessions"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Design a clean, student-friendly interface with a warm, focused aesthetic using earthy tones (sage green, warm beige, soft terracotta) and clear typography that makes academic planning feel organized and approachable",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette uses earthy, calming tones throughout the interface",
+        "Typography is clear and readable for students",
+        "Layout provides easy navigation between timetable, homework, and activity log sections",
+        "Visual hierarchy emphasizes important information like pending tasks and upcoming classes",
+        "Design feels cohesive and suitable for a student productivity tool"
+      ]
+    }
+  ],
+  "constraints": [],
+  "nonGoals": [
+    "Calendar integration with external services",
+    "Collaboration or sharing features with other users",
+    "Notification or reminder system",
+    "Mobile app version",
+    "Export functionality to PDF or other formats"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Student desk workspace hero image with books, notebooks, and natural lighting for the landing section (hero-workspace.dim_1200x600.png)",
+      "Simple timetable grid icon illustration in sage green (icon-timetable.dim_64x64.png)",
+      "Checkmark in circle icon illustration for homework completion (icon-homework.dim_64x64.png)",
+      "Journal or diary icon illustration for daily activities (icon-diary.dim_64x64.png)"
+    ],
+    "edits": []
+  }
+}

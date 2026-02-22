@@ -1,0 +1,19 @@
+{
+  "frontend/src/index.css": "Global styles with earthy OKLCH color palette (sage green, warm beige, soft terracotta) for both light and dark modes, creating a warm, student-friendly aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with custom fonts (Inter), earthy color tokens, custom shadows (soft, warm), and design system utilities.",
+  "frontend/src/App.tsx": "Main application component with tabbed navigation between Timetable, Homework, and Activity Log sections, featuring a hero image and responsive layout.",
+  "frontend/src/components/AppHeader.tsx": "Application header with branding, logo, and theme toggle button for light/dark mode switching.",
+  "frontend/src/components/AppFooter.tsx": "Footer component with copyright notice and attribution link to caffeine.ai with UTM tracking.",
+  "frontend/src/components/TimetableView.tsx": "Weekly timetable view displaying entries grouped by day with add/delete functionality and visual indicators for class schedules.",
+  "frontend/src/components/TimetableEntryForm.tsx": "Form component for adding timetable entries with subject, day, start time, and end time inputs.",
+  "frontend/src/components/HomeworkSection.tsx": "Container component that displays both school and tuition homework lists side by side with section header.",
+  "frontend/src/components/SchoolHomeworkList.tsx": "School homework tracker with add, mark as done, and list display functionality showing pending and completed counts.",
+  "frontend/src/components/TuitionHomeworkList.tsx": "Tuition homework tracker with add, mark as done, and list display functionality showing pending and completed counts.",
+  "frontend/src/components/ActivityLog.tsx": "Daily activity log component for recording and viewing activities grouped by date with timestamps.",
+  "frontend/src/hooks/useQueries.ts": "Empty placeholder file as feature-specific hooks are separated into individual files.",
+  "frontend/src/hooks/useTimetable.ts": "Custom React Query hook for managing timetable data with fetch, add, and delete operations.",
+  "frontend/src/hooks/useSchoolHomework.ts": "Custom React Query hook for managing school homework with fetch, add, and mark as done operations.",
+  "frontend/src/hooks/useTuitionHomework.ts": "Custom React Query hook for managing tuition homework with fetch, add, and mark as done operations.",
+  "frontend/src/hooks/useActivityLog.ts": "Custom React Query hook for managing activity log entries with fetch and add operations.",
+  "frontend/src/main.tsx": "Application entry point with QueryClient, InternetIdentity, and ThemeProvider setup for the React app."
+}

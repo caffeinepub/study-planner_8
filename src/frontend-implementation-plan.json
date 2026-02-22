@@ -1,0 +1,142 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Student Productivity App with Timetable, Homework Tracker, and Daily Log",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create timetable feature with add, edit, and delete functionality for time slots with subject, day, and time period",
+      "acceptanceCriteria": [
+        "Users can create new timetable entries with subject name, day, start time, and end time",
+        "Users can edit existing timetable entries",
+        "Users can delete timetable entries",
+        "Timetable displays entries organized by day of the week",
+        "All timetable data persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TimetableView.tsx",
+          "operation": "create",
+          "description": "Create timetable view component that displays a weekly grid of timetable entries organized by day of the week. Use backend methods getTimetable(), addTimetableEntry(), and deleteTimetableEntry() to fetch and manage data. Include add/edit/delete UI with forms for subject name, day selection, start time, and end time fields."
+        },
+        {
+          "path": "frontend/src/components/TimetableEntryForm.tsx",
+          "operation": "create",
+          "description": "Create a reusable form component for adding and editing timetable entries. Include input fields for activity/subject name, day of week dropdown, start time, and end time pickers. Support both create and edit modes. Use the shadcn-ui component library for form controls."
+        },
+        {
+          "path": "frontend/src/hooks/useTimetable.ts",
+          "operation": "create",
+          "description": "Create a custom hook that encapsulates timetable data fetching and mutations. Fetch entries using getTimetable(), handle add operations with addTimetableEntry(activity, dayOfWeek, startTime, endTime), and delete operations with deleteTimetableEntry(activity, dayOfWeek). Manage loading and error states."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create school homework tracker with add, mark done/pending, and delete functionality",
+      "acceptanceCriteria": [
+        "Users can add new school homework with title and optional description",
+        "Users can mark school homework as done or pending",
+        "Users can view a list of all school homework with completion status",
+        "Users can delete school homework entries",
+        "School homework data persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/SchoolHomeworkList.tsx",
+          "operation": "create",
+          "description": "Create school homework list component that displays all school homework items with completion status. Use backend methods getSchoolHomework() to fetch data and markSchoolHomeworkAsDone(hwid) to toggle completion status. Display homework description and completion checkbox. Include add homework form and delete button for each item. Use the icon-homework.dim_64x64.png image from frontend/public/assets/generated/icon-homework.dim_64x64.png for visual representation."
+        },
+        {
+          "path": "frontend/src/hooks/useSchoolHomework.ts",
+          "operation": "create",
+          "description": "Create a custom hook for managing school homework data. Fetch homework using getSchoolHomework(), add new homework with addSchoolHomework(description), and mark as done using markSchoolHomeworkAsDone(hwid). Handle loading and error states."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create tuition homework tracker with add, mark done/pending, and delete functionality",
+      "acceptanceCriteria": [
+        "Users can add new tuition homework with title and optional description",
+        "Users can mark tuition homework as done or pending",
+        "Users can view a list of all tuition homework with completion status",
+        "Users can delete tuition homework entries",
+        "Tuition homework data persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/TuitionHomeworkList.tsx",
+          "operation": "create",
+          "description": "Create tuition homework list component that displays all tuition homework items with completion status. Use backend methods getTuitionHomework() to fetch data and markTuitionHomeworkAsDone(hwid) to toggle completion status. Display homework description and completion checkbox. Include add homework form and delete button for each item. Reuse homework icon visual styling consistent with school homework."
+        },
+        {
+          "path": "frontend/src/hooks/useTuitionHomework.ts",
+          "operation": "create",
+          "description": "Create a custom hook for managing tuition homework data. Fetch homework using getTuitionHomework(), add new homework with addTuitionHomework(description), and mark as done using markTuitionHomeworkAsDone(hwid). Handle loading and error states."
+        },
+        {
+          "path": "frontend/src/components/HomeworkSection.tsx",
+          "operation": "create",
+          "description": "Create a container component that displays both school and tuition homework sections side by side or stacked. Import and render SchoolHomeworkList and TuitionHomeworkList components. Provide clear visual separation and labeling for each homework type."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create daily activity log with timestamp recording and view by date functionality",
+      "acceptanceCriteria": [
+        "Users can add new daily activity entries with description and timestamp",
+        "Users can view all activities logged for today",
+        "Users can view activities from previous days organized by date",
+        "Users can edit or delete activity entries",
+        "Activity log data persists across sessions"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ActivityLog.tsx",
+          "operation": "create",
+          "description": "Create activity log component that displays daily activities organized by date. Use backend method getActivityLogs() to fetch all activity entries. Display activities grouped by date with timestamps. Include form to add new activity using addActivityLog(description). Use the icon-diary.dim_64x64.png image from frontend/public/assets/generated/icon-diary.dim_64x64.png as section icon."
+        },
+        {
+          "path": "frontend/src/hooks/useActivityLog.ts",
+          "operation": "create",
+          "description": "Create a custom hook for managing activity log data. Fetch activities using getActivityLogs() and add new activities with addActivityLog(description). Provide date grouping logic to organize activities by day. Handle loading and error states."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Design clean, student-friendly interface with warm, focused aesthetic using earthy tones and clear typography",
+      "acceptanceCriteria": [
+        "Color palette uses earthy, calming tones throughout the interface",
+        "Typography is clear and readable for students",
+        "Layout provides easy navigation between timetable, homework, and activity log sections",
+        "Visual hierarchy emphasizes important information like pending tasks and upcoming classes",
+        "Design feels cohesive and suitable for a student productivity tool"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles to implement earthy color palette with sage green, warm beige, and soft terracotta tones. Define CSS custom properties for primary colors (sage green), background colors (warm beige), and accent colors (soft terracotta). Ensure clear, readable typography suitable for student productivity application."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Extend Tailwind configuration to include custom color palette with sage green, warm beige, and soft terracotta as named theme colors. Configure typography plugin for clear, readable fonts. Define spacing and layout utilities that support organized, student-friendly interface design."
+        },
+        {
+          "path": "frontend/src/components/AppLayout.tsx",
+          "operation": "create",
+          "description": "Create main layout component that provides navigation between timetable, homework tracker, and activity log sections. Include hero section with the hero-workspace.dim_1200x600.png image from frontend/public/assets/generated/hero-workspace.dim_1200x600.png. Implement tabbed or sidebar navigation with clear visual hierarchy. Use icons icon-timetable.dim_64x64.png, icon-homework.dim_64x64.png, and icon-diary.dim_64x64.png from frontend/public/assets/generated/ for navigation items. Apply earthy color scheme throughout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update main App component to use AppLayout as the primary wrapper. Wire in TimetableView, HomeworkSection, and ActivityLog components as routable sections or tabs within the layout. Ensure navigation between sections is functional and user-friendly."
+        }
+      ]
+    }
+  ]
+}

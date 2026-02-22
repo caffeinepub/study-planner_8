@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "A productivity app for students with three main features: timetable creation, homework tracking (school and tuition), and daily activity logging",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Student desk workspace hero image with books, notebooks, and natural lighting for the landing section (hero-workspace.dim_1200x600.png)\n- Simple timetable grid icon illustration in sage green (icon-timetable.dim_64x64.png)\n- Checkmark in circle icon illustration for homework completion (icon-homework.dim_64x64.png)\n- Journal or diary icon illustration for daily activities (icon-diary.dim_64x64.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-timetable-feature-that-allows-users-to-add-edit-and-delete-time-slots-with-subject-activity-name-day-of-the-week-and-time-period",
+      "title": "Create a timetable feature that allows users to add, edit, and delete time slots with subject/activity name, day of the week, and time period",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-homework-tracker-that-allows-users-to-add-school-homework-tasks-and-mark-them-as-done-or-pending",
+      "title": "Create a homework tracker that allows users to add school homework tasks and mark them as done or pending",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-homework-tracker-that-allows-users-to-add-tuition-homework-tasks-and-mark-them-as-done-or-pending",
+      "title": "Create a homework tracker that allows users to add tuition homework tasks and mark them as done or pending",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-daily-activity-log-that-allows-users-to-record-things-they-did-today-with-timestamps",
+      "title": "Create a daily activity log that allows users to record things they did today with timestamps",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-clean-student-friendly-interface-with-a-warm-focused-aesthetic-using-earthy-tones-sage-green-warm-beige-soft-terracotta-and-clear-typography-that-makes-academic-planning-feel-organized-and-approachable",
+      "title": "Design a clean, student-friendly interface with a warm, focused aesthetic using earthy tones (sage green, warm beige, soft terracotta) and clear typography that makes academic planning feel organized and approachable",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create and manage timetable",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Track school and tuition homework completion status",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Log daily activities and things done today",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Study Planner",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
